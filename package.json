@@ -41,7 +41,7 @@
     "@asyncapi/generator": "1.13.1",
     "@asyncapi/html-template": "0.28.4",
     "js-yaml": "^4.1.1",
-    "reflect-metadata": "0.2.1"
+    "reflect-metadata": "^0.2.2"
   },
   "devDependencies": {
     "@nestjs/cli": "^11.0.16",
