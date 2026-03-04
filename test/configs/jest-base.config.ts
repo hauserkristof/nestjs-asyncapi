@@ -17,7 +17,7 @@ export const baseConfig: Config = {
     ],
   },
   transformIgnorePatterns: [
-    '/node_modules/(@asyncapi/generator|fs\\.extra|fs-extra)/',
+    '/node_modules/(@asyncapi/generator|fs\\.extra|fs-extra|mkdirp)/',
   ],
   testTimeout: 30000,
   collectCoverageFrom: ['**/*.(t|j)s'],
